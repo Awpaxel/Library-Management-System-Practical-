@@ -5,7 +5,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-blue)
 ![JPA](https://img.shields.io/badge/JPA-3.1.0-red)
 
-Patika+ Full Stack Web Development Bootcamp kapsamında geliştirilmiş, JPA/Hibernate kullanarak veritabanı ilişkilerini yöneten bir kütüphane yönetim sistemi uygulamasıdır.
+Patika+ Backend Web Development Bootcamp kapsamında geliştirilmiş, JPA/Hibernate kullanarak veritabanı ilişkilerini yöneten bir kütüphane yönetim sistemi uygulamasıdır.
 
 ## 📋 İçindekiler
 
